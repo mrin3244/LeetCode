@@ -8,6 +8,7 @@ class Solution {
         return mergeSort(nums, low, high);
     }
 
+    //using merge sort
     private int[] mergeSort(int[] nums, int low, int high){
         if(low >= high){
             return nums;
